@@ -1,0 +1,115 @@
+{
+  "format": "telecom_ads_v1",
+  "exported_at": "2026-05-18 21:39:47",
+  "tables": {
+    "users": [
+      {
+        "id": 1,
+        "username": "director",
+        "password": "director123",
+        "full_name": "Ирина Макарова",
+        "role": "director",
+        "phone": "",
+        "contact_person": ""
+      },
+      {
+        "id": 2,
+        "username": "manager",
+        "password": "manager123",
+        "full_name": "Павел Миронов",
+        "role": "manager",
+        "phone": "",
+        "contact_person": ""
+      },
+      {
+        "id": 3,
+        "username": "agent",
+        "password": "agent123",
+        "full_name": "Алексей Орлов",
+        "role": "agent",
+        "phone": "+7-900-111-22-33",
+        "contact_person": ""
+      },
+      {
+        "id": 4,
+        "username": "client",
+        "password": "client123",
+        "full_name": "ООО Вектор",
+        "role": "client",
+        "phone": "+7-900-555-66-77",
+        "contact_person": "Смирнов Д.А."
+      }
+    ],
+    "companies": [
+      {
+        "id": 1,
+        "user_id": 4,
+        "company_name": "ООО Вектор",
+        "bank_details": "Р/с 40702810..., БИК 044525225, ПАО Банк",
+        "phone": "+7-900-555-66-77",
+        "contact_person": "Смирнов Д.А."
+      }
+    ],
+    "programs": [
+      {
+        "id": 1,
+        "title": "Новости 24",
+        "air_date": "2026-04-01",
+        "air_time": "19:00",
+        "dur_minutes": 60,
+        "rating": 8.4,
+        "status": "planned"
+      },
+      {
+        "id": 2,
+        "title": "Спорт Сегодня",
+        "air_date": "2026-04-01",
+        "air_time": "21:00",
+        "dur_minutes": 45,
+        "rating": 7.1,
+        "status": "planned"
+      },
+      {
+        "id": 3,
+        "title": "Вечернее Шоу",
+        "air_date": "2026-04-02",
+        "air_time": "20:30",
+        "dur_minutes": 50,
+        "rating": 9.0,
+        "status": "planned"
+      }
+    ],
+    "prices": [
+      {
+        "id": 1,
+        "prog_id": 1,
+        "price_per_min": 29800.0,
+        "note": "Базовый расчет по рейтингу",
+        "updated_at": "2026-05-18 21:39:17"
+      },
+      {
+        "id": 2,
+        "prog_id": 2,
+        "price_per_min": 27200.0,
+        "note": "Базовый расчет по рейтингу",
+        "updated_at": "2026-05-18 21:39:17"
+      },
+      {
+        "id": 3,
+        "prog_id": 3,
+        "price_per_min": 31000.0,
+        "note": "Базовый расчет по рейтингу",
+        "updated_at": "2026-05-18 21:39:17"
+      }
+    ],
+    "agent_rates": [
+      {
+        "id": 1,
+        "agent_id": 3,
+        "comm_percent": 8.5
+      }
+    ],
+    "requests": [],
+    "invoices": []
+  }
+}
